@@ -18,6 +18,8 @@ A Claude skill that turns scene ideas, stories and screenplays into prompts for
   `/cantina-prompt recreate the dialog where he said hello. They face the camera, not each other.`
 - **Full detail mode** writes each scene so it stands on its own: location, positions,
   actions and facing restated for every moment.
+- **Production sheet** of every location and special outfit, so scenes stay consistent.
+- **Creates the scenes in Cantina** for you with `--create-scenes`, through Claude in Chrome.
 - **Social media post** for each new video: title options, description, short caption
   and tags.
 
@@ -46,7 +48,14 @@ Download `plugins/cantina-prompt/skills/cantina-prompt` as a zip and upload it i
 | Social post | add `no social` or `with social` | `/cantina-prompt social off` / `social on` |
 | Detail level | add `full detail` | `/cantina-prompt detail full` / `detail standard` |
 
+| Wardrobe (on by default) | `--no-wardrobe` | `/cantina-prompt wardrobe off` / `wardrobe on` |
+| Locations in Cantina (off by default) | `--locations` | `/cantina-prompt locations on` / `locations off` |
+| Create scenes (off by default) | `--create-scenes` | `/cantina-prompt create-scenes on` / `create-scenes off` |
+
 Recreated scenes always use full detail.
+
+`library/*.csv` records the outfits and locations you've made in Cantina. It starts empty.
+Back it up before updating the plugin.
 
 ## Notes
 

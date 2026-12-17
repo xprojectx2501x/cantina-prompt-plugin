@@ -1,4 +1,7 @@
 {
   "social_post": true,
-  "detail": "standard"
+  "detail": "standard",
+  "create_scenes": false,
+  "wardrobe": true,
+  "locations": false
 }
